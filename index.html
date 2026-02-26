@@ -1,14 +1,9 @@
-
-<!-- <script>
-    AOS.init();
-  </script> -->
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Responsive Personal Portfolio</title>
+    <title>Subashini M · Frontend Portfolio</title>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
@@ -19,13 +14,18 @@
             <div>
                 <a href="#" class="nav_logo">SUBASHINI M</a>
             </div>
+            <div class="theme_toggle" id="theme_toggle">
+                <i class='bx bx-moon'></i>
+            </div>
             <div class="nav_menu" id="nav_menu">
                 <ul class="nav_list">
                     <li class="nav_items"><a href="#home" class="nav_link active">Home</a></li>
-                    <li class="nav_items"><a href="#about" class="nav_link active">About</a></li>
-                    <li class="nav_items"><a href="#skills" class="nav_link active">Skills</a></li>
-                    <li class="nav_items"><a href="#projects" class="nav_link active">Projects</a></li>
-                    <li class="nav_items"><a href="#contact" class="nav_link active">Contact</a></li>
+                    <li class="nav_items"><a href="#about" class="nav_link">About</a></li>
+                    <li class="nav_items"><a href="#skills" class="nav_link">Skills</a></li>
+                    <li class="nav_items"><a href="#internship" class="nav_link">Internship</a></li>
+                    <li class="nav_items"><a href="#certificates" class="nav_link">Certificates</a></li>
+                    <li class="nav_items"><a href="#projects" class="nav_link">Projects</a></li>
+                    <li class="nav_items"><a href="#contact" class="nav_link">Contact</a></li>
                 </ul>
             </div>
             <div class="nav_toggle" id="nav_toggle">
@@ -33,66 +33,81 @@
             </div>
         </nav>
     </header>
+
     <main class="main">
-        <!-- home section  -->
-         <section class="home bd_grid" id="home">
+        <!-- HOME section -->
+        <section class="home bd_grid" id="home">
             <div class="home_data" data-aos="fade-down">
-                <h1 class="home_title">Hi,<br>I'm <span class="home_title_color">SUBASHINI M</span>
-                <br>Frontend Developer</h1>
+                <h1 class="home_title">Hi,<br>I'm <span class="home_title_color">SUBASHINI M</span><br>Software Developer</h1>
                 <a href="#contact" class="button">Contact</a>
+                
+                <!-- RESUME BUTTON (PDF) added here -->
+                <div class="resume_wrap">
+                    <a href="./final year resume1.pdf" download="final year resume1.pdf" class="resume_btn">
+                        <i class='bx bx-download'></i> Download Resume (PDF)
+                    </a>
+                </div>
+                
                 <div class="home_social">
                     <a href="#" class="home_social_icon" data-aos="fade-down" data-aos-delay="200">
                         <i class='bx bxl-github'></i>
                     </a>
-                </div> 
+                    <a href="#" class="home_social_icon" data-aos="fade-down" data-aos-delay="250">
+                        <i class='bx bxl-linkedin'></i>
+                    </a>
+                </div>
             </div>
-           
-
+            
             <div class="home_img">
-                <img src="./SVGFiles/home.png" data-aos="fade-left" data-aos-delay="350">
+                <img src="./SVGFiles/home.png" data-aos="fade-left" data-aos-delay="350" alt="home illustration">
             </div>
-         </section>
+        </section>
 
-         <!-- about section  -->
-         <section class="about section" id="about">
+        <!-- ABOUT section -->
+        <section class="about section" id="about">
             <h2 class="section_title" data-aos="fade-down">About</h2>
             <div class="about_container bd_grid">
                 <div class="about_img" data-aos="fade-down" data-aos-delay="250">
-                   <img src="./SVGFiles/linkedinphoto.jpg" alt="">
+                    <img src="./SVGFiles/linkedinphoto.jpg" alt="profile">
                 </div>
                 <div>
-                 <h2 class="about_subtitle" data-aos="fade-down" data-aos-delay="350">I'm SUBASHINI M</h2>
-                 <p class="about_text" data-aos="fade-down" data-aos-delay="450">Hi, I'm a frontend developer and software engineer, passionate about crafting user-friendly, efficient, and responsive web applications.
- 
-                     Currently pursuing a B.E. in Computer Science Engineering at Government College of Engineering, Salem, I have a strong foundation in HTML, CSS, JavaScript, C++, and Java. My recent internship at CodeSoft allowed me to apply my frontend development skills in real-world projects.
-                     
-                     I am passionate about DSA & problem-solving, aiming for a successful career in software development. My goal is to work on innovative projects that make an impact.</p>
+                    <h2 class="about_subtitle" data-aos="fade-down" data-aos-delay="350">I'm SUBASHINI M</h2>
+                    <p class="about_text" data-aos="fade-down" data-aos-delay="450">
+                        Hi, I'm a frontend developer and software engineer, passionate about crafting user-friendly, 
+                        efficient, and responsive web applications. Currently pursuing a B.E. in Computer Science Engineering 
+                        at Government College of Engineering, Salem, I have a strong foundation in HTML, CSS, JavaScript, C++, 
+                        and Java. My recent internship at CodeSoft allowed me to apply my frontend development skills in 
+                        real-world projects. I am passionate about DSA & problem-solving, aiming for a successful career in 
+                        software development. My goal is to work on innovative projects that make an impact.
+                    </p>
                 </div>
             </div>
-         </section>
+        </section>
 
-         <!-- skills section  -->
-         <section class="skills section" id="skills">
-            <h2 class="section_title"  data-aos="fade-down">Skills</h2>
+        <!-- SKILLS section -->
+        <section class="skills section" id="skills">
+            <h2 class="section_title" data-aos="fade-down">Skills</h2>
             <div class="skills_container bd_grid">
                 <div>
-                    <h2 class="skills_subtitle"  data-aos="fade-down" data-aos-delay="250">Professional Skills</h2>
-                    <p  class="skills_text"  data-aos="fade-down" data-aos-delay="350">You don't have to be great to start, but you have to start to be great.</p>
-                    <!-- skills html  -->
-                     <div class="skills_data"  data-aos="fade-right">
+                    <h2 class="skills_subtitle" data-aos="fade-down" data-aos-delay="250">Professional Skills</h2>
+                    <p class="skills_text" data-aos="fade-down" data-aos-delay="350">
+                        You don't have to be great to start, but you have to start to be great.
+                    </p>
+                    
+                    <!-- HTML -->
+                    <div class="skills_data" data-aos="fade-right">
                         <div class="skills_name">
-                            <!-- <i class='bx bxl-css3'></i> -->
                             <i class='bx bxl-html5 skills_icon'></i>
-                            <span class="skill_name">Html</span>
+                            <span class="skill_name">HTML</span>
                         </div>
                         <div>
                             <span class="skill_percentage">95%</span>
                         </div>
                         <div class="skill_bar skill_html"></div>
-                     </div>
+                    </div>
 
-                     <!-- skills css  -->
-                     <div class="skills_data"  data-aos="fade-right" data-aos-delay="150">
+                    <!-- CSS -->
+                    <div class="skills_data" data-aos="fade-right" data-aos-delay="150">
                         <div class="skills_name">
                             <i class='bx bxl-css3 skills_icon'></i>
                             <span class="skill_name">CSS</span>
@@ -101,130 +116,239 @@
                             <span class="skill_percentage">75%</span>
                         </div>
                         <div class="skill_bar skill_css"></div>
-                     </div>
+                    </div>
 
-                     <!-- skills javascript -->
-                     <div class="skills_data" data-aos="fade-right" data-aos-delay="250">
+                    <!-- JavaScript -->
+                    <div class="skills_data" data-aos="fade-right" data-aos-delay="250">
                         <div class="skills_name">
-                            <i class='bx bxl-javascript skills_icon' ></i>
+                            <i class='bx bxl-javascript skills_icon'></i>
                             <span class="skill_name">JavaScript</span>
                         </div>
                         <div>
                             <span class="skill_percentage">90%</span>
                         </div>
                         <div class="skill_bar skill_javascript"></div>
-                     </div>
+                    </div>
 
-                     <!-- skills C++ -->
-                     <div class="skills_data" data-aos="fade-right" data-aos-delay="350">
+                    <!-- C++ -->
+                    <div class="skills_data" data-aos="fade-right" data-aos-delay="350">
                         <div class="skills_name">
-                            <i class='bx bxl-c-plus-plus skills_icon' ></i>
+                            <i class='bx bxl-c-plus-plus skills_icon'></i>
                             <span class="skill_name">C++</span>
                         </div>
                         <div>
                             <span class="skill_percentage">85%</span>
                         </div>
                         <div class="skill_bar skill_c_plus_plus"></div>
-                     </div>
+                    </div>
 
-                    <!-- skills java-->
+                    <!-- Java -->
                     <div class="skills_data" data-aos="fade-right" data-aos-delay="450">
                         <div class="skills_name">
-                            <i class='bx bxl-java skills_icon' ></i>
+                            <i class='bx bxl-java skills_icon'></i>
                             <span class="skill_name">Java</span>
                         </div>
                         <div>
                             <span class="skill_percentage">95%</span>
                         </div>
                         <div class="skill_bar skill_java"></div>
-                     </div> 
-
-
+                    </div>
+                    <div class="skills_data" data-aos="fade-right">
+                        <div class="skills_name">
+                            <i class='bx bxl-html5 skills_icon'></i>
+                            <span class="skill_name">Python</span>
+                        </div>
+                        <div>
+                            <span class="skill_percentage">93%</span>
+                        </div>
+                        <div class="skill_bar skill_python"></div>
+                    </div>
+                    <div class="skills_data" data-aos="fade-right">
+                        <div class="skills_name">
+                            <i class='bx bxl-html5 skills_icon'></i>
+                            <span class="skill_name">SQL</span>
+                        </div>
+                        <div>
+                            <span class="skill_percentage">98%</span>
+                        </div>
+                        <div class="skill_bar skill_sql"></div>
+                    </div>
                 </div>
-                   <img src="./SVGFiles/skills.png" data-aos="fade-left" data-aos-delay="350">
-                <div>
+                
+                <img src="./SVGFiles/skills.png" data-aos="fade-left" data-aos-delay="350" alt="skills illustration">
+            </div>
+        </section>
 
+        <!-- INTERNSHIP SECTION (NEW) -->
+        <section class="section" id="internship">
+            <h2 class="section_title" data-aos="fade-down">Internship</h2>
+            <div class="internship_container bd_grid">
+                <div class="internship_card" data-aos="zoom-in">
+                    <h3>CodeSoft</h3>
+                    <div class="company">Frontend Developer Intern</div>
+                    <div class="duration">Feb 2025 – Mar 2025</div>
+                    <ul>
+                        <li>Developed responsive landing pages and interactive components using HTML, CSS, JavaScript.</li>
+                        <li>Collaborated with design team to implement responsive web design.</li>
+                        <li>Optimized web performance and cross-browser compatibility.</li>
+                    </ul>
+                </div>
+                
+                <!-- You can add more internships here -->
+                <div class="internship_card" data-aos="zoom-in" data-aos-delay="150">
+                    <h3>AICTE and Edunet Foundation</h3>
+                    <div class="company">AI and ML intern</div>
+                    <div class="duration">Jan 2026 – feb 2026</div>
+                    <ul>
+                        <li>Worked on AI and ML concepts including data preprocessing, model training, and evaluation.</li>
+                        <li>Built and tested machine learning models using Python and relevant libraries.</li>
+                        <li>Analyzed datasets to extract insights and improve prediction accuracy.</li>
+                        <li>Collaborated on mini-projects related to real-world AI applications.</li>
+                    </ul>
+                </div>
+
+                <div class="internship_card" data-aos="zoom-in" data-aos-delay="150">
+                    <h3>Ideal Formatics Group of Companies</h3>
+                    <div class="company">Full Stack Web Development Intern</div>
+                    <div class="duration">Jun 2025 – July 2025</div>
+                    <ul>
+                        <li>Developed responsive web pages using HTML, CSS, and JavaScript.</li>
+                        <li>Worked on backend integration and handled basic database operations.</li>
+                       <li>Implemented form validation and improved website performance.</li>
+                       <li>Tested and debugged applications to ensure cross-browser compatibility.</li>
+    </ul>
+                    </ul>
+                </div>
+
+                <div class="internship_card" data-aos="zoom-in" data-aos-delay="150">
+                    <h3>ShadowFox</h3>
+                    <div class="company">Java Developer Intern</div>
+                    <div class="duration">Apr 2025 – May 2025</div>
+                    <ul>
+                        <li>Developed Java-based applications using OOP principles.</li>
+                        <li>Worked on building and optimizing backend logic for projects.</li>
+                        <li>Implemented CRUD operations using Java and database connectivity.</li>
+                        <li>Debugged and tested applications to improve performance and reliability.</li>
+                    </ul>
                 </div>
             </div>
+        </section>
 
-         </section>
+        <!-- CERTIFICATES SECTION (with download) -->
+        <section class="section" id="certificates">
+            <h2 class="section_title" data-aos="fade-down">Certificates</h2>
+            <div class="certificate_container bd_grid">
+                <!-- Certificate 1 -->
+                <div class="certificate_card" data-aos="flip-left" data-aos-delay="100">
+                    <!-- <i class='bx bxl-nptel'></i> -->
+                    <h4>NPTEL certification IIT MADRAS (The joy of computing using python)</h4>
+                    <p>Issued: April 2025</p>
+                    <a href="./certificates/The Joy of Computing using Python.pdf" download class="certificate_download">
+                        <i class='bx bxs-download'></i> Download
+                    </a>
+                </div>
+                
+                <!-- Certificate 2 -->
+                <div class="certificate_card" data-aos="flip-left" data-aos-delay="200">
+                    <!-- <i class='bx bxl-java'></i> -->
+                    <h4>Data Structures Certification at coursera</h4>
+                    <p>Issued: Dec 2024</p>
+                    <a href="./certificates/CoureseraDataStructures.pdf" download class="certificate_download">
+                        <i class='bx bxs-download'></i> Download
+                    </a>
+                </div>
+                
+                <!-- Certificate 3 -->
+                <div class="certificate_card" data-aos="flip-left" data-aos-delay="300">
+                    <!-- <i class='bx bxl-javascript'></i> -->
+                    <h4>Responsive Web Design certification At FreeCodeCamp</h4>
+                    <p>Issued: March 2025</p>
+                    <a href="./certificates/freecodecampcertificate.pdf" download class="certificate_download">
+                        <i class='bx bxs-download'></i> Download
+                    </a>
+                </div>
 
-         <!-- projects section  -->
-         <section class="projects" id="projects">
+                <div class="certificate_card" data-aos="flip-left" data-aos-delay="300">
+                    <!-- <i class='bx bxl-javascript'></i> -->
+                    <h4>Cyber Security Certification At Saviynt</h4>
+                    <p>Issued: DEC 2025</p>
+                    <a href="./certificates/saviynt cyber certificate.pdf" download class="certificate_download">
+                        <i class='bx bxs-download'></i> Download
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS section -->
+        <section class="projects section" id="projects">
             <h2 class="section_title" data-aos="fade-down">Projects</h2>
             <div class="projects_container bd_grid">
                 <div class="project-card">
-                    <img src="./SVGFiles/project1.png" alt="Project 1">
+                    <img src="./SVGFiles/plagiarismimage.jpg" alt="Plagiarism Detector Project">
+                    <h3 class="project-title">PLAGIARISM DETECTOR (Machine Learning Project)</h3>
+                    <p class="project-description">Developed an AI-based plagiarism detector using TF-IDF feature extraction and Support 
+                    Vector   Machine (SVM) for accurate document comparison </p>
+                    <a href="https://github.com/subashinim494/Plagiarism-Detector" class="project-link">View Project →</a>
+                </div>
+
+                <div class="project-card">
+                    <img src="./SVGFiles/jobScamimage.jpg" alt="Job Scam Detector Project">
+                    <h3 class="project-title">AI-Powered Job Scam Detection System (Python | Deep Learning)</h3>
+                    <p class="project-description">Developed an AI-based fake job detection system using LSTM for contextual text analysis 
+                    to accurately classify fraudulent and legitimate job postings</p>
+                    <a href="https://subashinim494.github.io/AI-Powered-Job-Scam-Detection-System/" class="project-link">View Project →</a>
+                </div>
+
+                <div class="project-card">
+                    <img src="./SVGFiles/project1.png" alt="Landing Page Project">
                     <h3 class="project-title">Landing Page</h3>
-                    <p class="project-description">This Landing Page is built using HTML and CSS, featuring a modern and responsive design.</p>
-                    <a href="https://subashinim494.github.io/Codesoft/" class="project-link">View Project</a>
+                    <p class="project-description">Modern responsive landing page using HTML & CSS.</p>
+                    <a href="https://subashinim494.github.io/Codesoft/" class="project-link">View Project →</a>
                 </div>
-                <div class="project-card">
-                    <img src="./SVGFiles/project2.png" alt="Project 2">
-                    <h3 class="project-title">Calculator</h3>
-                    <p class="project-description">This Calculator is built using HTML, CSS, and JavaScript, providing a simple yet interactive user experience. It supports basic arithmetic operations like addition, subtraction, multiplication, and division</p>
-                    <a href="https://subashinim494.github.io/CodeSoft1/" class="project-link">View Project</a>
-                </div>
-
-                <!-- <div class="project-card">
-                    <img src="project2.jpg" alt="Project 2">
-                    <h3 class="project-title">Project Name 2</h3>
-                    <p class="project-description">Short description of the project.</p>
-                    <a href="#" class="project-link">View Project</a>
-                </div>
-
-                <div class="project-card">
-                    <img src="project2.jpg" alt="Project 2">
-                    <h3 class="project-title">Project Name 2</h3>
-                    <p class="project-description">Short description of the project.</p>
-                    <a href="#" class="project-link">View Project</a>
-                </div> -->
-            </div>
-            </div>
-                <img src="./SVGFiles/projects.png"  data-aos="fade-right" data-aos-delay="450">
                 
-            <div>
+                <div class="project-card">
+                    <img src="./SVGFiles/project2.png" alt="Calculator Project">
+                    <h3 class="project-title">Calculator</h3>
+                    <p class="project-description">Interactive calculator with JS (basic arithmetic operations).</p>
+                    <a href="https://subashinim494.github.io/CodeSoft1/" class="project-link">View Project →</a>
+                </div>
+            </div>
+            
+            <img src="./SVGFiles/projects.png" data-aos="fade-right" data-aos-delay="450" class="projects_illustration" alt="projects illustration">
+        </section>
 
-         </section>
-
-
-         <!-- contact section  -->
-         <section class="contact section" id="contact">
-            <h2 class="section_title"  data-aos="fade-down">Contact</h2>
+        <!-- CONTACT section -->
+        <section class="contact section" id="contact">
+            <h2 class="section_title" data-aos="fade-down">Contact</h2>
             <div class="contact_container bd_grid">
                 <form action="#" class="contact_form">
                     <input type="text" placeholder="Name" class="control_input" data-aos="fade-right" data-aos-delay="200">
-                    <input type="mail" placeholder="Email" class="control_input" data-aos="fade-right" data-aos-delay="400">
-                    <textarea name="" id="" cols="0" rows="10" class="control_input" data-aos="fade-right" data-aos-delay="600"> </textarea>
-                    <input type="button" value="Send" class="control_button button" data-aos="fade-right" data-aos-delay="600">
+                    <input type="email" placeholder="Email" class="control_input" data-aos="fade-right" data-aos-delay="400">
+                    <textarea cols="30" rows="6" placeholder="Message" class="control_input" data-aos="fade-right" data-aos-delay="600"></textarea>
+                    <input type="button" value="Send" class="control_button button" data-aos="fade-right" data-aos-delay="800">
                 </form>
             </div>
-         </section>
-
-         <!-- footer section  -->
-          <footer class="footer">
-            <p class="footer_title" data-aos="fade-left">SUBASHINI M</p>
-            <div class="footer_social">
-                <a href="#" class="footer_icon">
-                    <i class='bx bxl-github'></i>
-                </a>
-
-            </div>
-            <p>&#169;2025 copyright all right reserved</p>
-          </footer>
-
+        </section>
     </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p class="footer_title" data-aos="fade-left">SUBASHINI M</p>
+        <div class="footer_social">
+            <a href="#" class="footer_icon"><i class='bx bxl-github'></i></a>
+            <a href="#" class="footer_icon"><i class='bx bxl-linkedin'></i></a>
+        </div>
+        <p>&#169; 2025 copyright all right reserved</p>
+    </footer>
+
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script src="script.js"></script>
     <script>
         AOS.init({
-            duration:1000,
+            duration: 1000,
             easing: 'ease',
             once: false,
         });
     </script>
-    
 </body>
 </html>
-
-
